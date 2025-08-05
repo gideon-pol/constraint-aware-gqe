@@ -1,0 +1,16 @@
+pennylane
+numpy
+h5py
+multidict
+aiohttp
+fsspec
+torch
+holoviews
+pandas
+hvplot
+matplotlib
+networkx
+tqdm
+torch_geometric
+qiskit
+seaborn
